@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #020617;
+    font-family: var(--sans);
+    color: #f8fafc;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  /* Custom subtle scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 9999px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+  }
+}
+
+/* Hide Cesium default credit container and toolbar (we have custom Google Earth chrome) */
+.cesium-widget-credits,
+.cesium-viewer-bottom,
+.cesium-viewer-toolbar {
+  display: none !important;
+}
+
+.cesium-widget canvas {
+  width: 100% !important;
+  height: 100% !important;
+  outline: none;
+}
+
+.scientific-input {
+  width: 100%;
+  border: 1px solid #294357;
+  border-radius: 8px;
+  background: #07131f;
+  padding: 8px 10px;
+  color: #e9f1f7;
+  font-size: 12px;
+  outline: none;
+}
+
+.scientific-input:focus {
+  border-color: #36d9cc;
+  box-shadow: 0 0 0 2px rgb(54 217 204 / 12%);
+}

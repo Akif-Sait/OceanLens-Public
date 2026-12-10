@@ -1,0 +1,80 @@
+{
+  "dataset_id": "copernicus-glo12-indian-operational",
+  "source_checksum": "1e6c355365b12838c77e9872780944b4e72fb44a27f87212773360a3856730a5",
+  "model_time": "2026-09-07T00:00:00+00:00",
+  "profiles": 20,
+  "native_depths_m": [
+    0.49402499198913574,
+    266.0403137207031,
+    1062.43994140625,
+    1941.8929443359375
+  ],
+  "metrics": {
+    "temperature": {
+      "0": {
+        "samples": 8,
+        "mae": 0.39448886322591425,
+        "rmse": 0.4290954807340459,
+        "bias": -0.09520266704641633
+      },
+      "overall": {
+        "samples": 53,
+        "mae": 0.2915044601163373,
+        "rmse": 0.4622065542438336,
+        "bias": -0.12487864279789693
+      },
+      "250": {
+        "samples": 19,
+        "mae": 0.4429353482020076,
+        "rmse": 0.6889045567576497,
+        "bias": -0.1349293407509442
+      },
+      "1000": {
+        "samples": 14,
+        "mae": 0.13768942332496367,
+        "rmse": 0.1764227951594418,
+        "bias": -0.0959205228341672
+      },
+      "2000": {
+        "samples": 12,
+        "mae": 0.16253349483091048,
+        "rmse": 0.18182314386304607,
+        "bias": -0.16253349483091048
+      }
+    },
+    "salinity": {
+      "0": {
+        "samples": 8,
+        "mae": 0.11148285752229636,
+        "rmse": 0.14587379759974647,
+        "bias": 0.08145419148808575
+      },
+      "overall": {
+        "samples": 53,
+        "mae": 0.04189905539950337,
+        "rmse": 0.08024510859444928,
+        "bias": 0.013452501860053995
+      },
+      "250": {
+        "samples": 19,
+        "mae": 0.05628296974477296,
+        "rmse": 0.09381584168622278,
+        "bias": -0.00035761838660725313
+      },
+      "1000": {
+        "samples": 14,
+        "mae": 0.01368515660250986,
+        "rmse": 0.01506391493810787,
+        "bias": 0.00525453165154488
+      },
+      "2000": {
+        "samples": 12,
+        "mae": 0.005651538200790303,
+        "rmse": 0.007329472906860403,
+        "bias": -0.0004516355914928975
+      }
+    }
+  },
+  "independence_warning": "Copernicus GLO12 may assimilate these or related in-situ observations; this is a collocation agreement audit, not independent forecast validation.",
+  "accuracy_policy": "Report MAE, RMSE, signed bias, sample count, profile count and depth separately; no percentage accuracy is derived."
+}

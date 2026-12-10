@@ -1,0 +1,330 @@
+﻿{
+  "products": [
+    {
+      "title": "Global Ocean Physics Analysis and Forecast",
+      "product_id": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_ANALYSISFORECAST_PHY_001_024.jpg",
+      "description": "The Operational Mercator global ocean analysis and forecast system at 1/12 degree is providing 10 days of 3D global ocean forecasts updated daily. The time series is aggregated in time in order to reach a two full year�s time series sliding window.\n\nThis product includes daily and monthly mean files of temperature, salinity, currents, sea level, mixed layer depth and ice parameters from the top to the bottom over the global ocean. It also includes hourly mean surface fields for sea level height, temperature and currents. The global ocean output files are displayed with a 1/12 degree horizontal resolution with regular longitude/latitude equirectangular projection.\n\n50 vertical levels are ranging from 0 to 5500 meters.\n\nThis product also delivers a special dataset for surface current which also includes wave and tidal drift called SMOC (Surface merged Ocean Current).",
+      "digital_object_identifier": "10.48670/moi-00016",
+      "sources": [
+        "Numerical models"
+      ],
+      "processing_level": "Level 4",
+      "production_center": "Mercator Ocean International",
+      "keywords": [
+        "target-application#seaiceforecastingapplication",
+        "oceanographic-geographical-features",
+        "numerical-model",
+        "northward-sea-water-velocity",
+        "eastward-sea-water-velocity",
+        "sea-surface-wave-stokes-drift-x-velocity",
+        "sea-surface-wave-stokes-drift-y-velocity",
+        "ocean-mixed-layer-thickness-defined-by-sigma-theta",
+        "sea-water-pressure-at-sea-floor",
+        "sea-ice-speed",
+        "sea-surface-height-above-geoid",
+        "sea-ice-thickness",
+        "sea-ice-area-fraction",
+        "sea-water-potential-temperature-at-sea-floor",
+        "surface-snow-thickness",
+        "age-of-sea-ice",
+        "sea-water-salinity",
+        "eastward-sea-ice-velocity",
+        "northward-sea-ice-velocity",
+        "sea-water-potential-temperature",
+        "sea-ice-surface-temperature",
+        "sea-ice-albedo",
+        "model-level-number-at-sea-floor",
+        "upward-sea-water-velocity",
+        "cell-thickness",
+        "sea-floor-depth-below-geoid",
+        "invariant",
+        "forecast",
+        "near-real-time",
+        "marine-resources",
+        "coastal-marine-environment",
+        "marine-safety",
+        "weather-climate-and-seasonal-forecasting",
+        "global-ocean",
+        "level-4",
+        "sea-level",
+        "in-situ-ts-profiles",
+        "sea-ice-concentration-and/or-thickness",
+        "sst"
+      ],
+      "datasets": [
+        {
+          "dataset_id": "cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m",
+          "dataset_name": "daily mean fields from Global Ocean Physics Analysis and Forecast updated Daily",
+          "product_id": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+          "digital_object_identifier": "10.48670/moi-00016",
+          "versions": [
+            {
+              "label": "202406",
+              "parts": [
+                {
+                  "name": "default",
+                  "services": [
+                    {
+                      "service_name": "original-files",
+                      "service_short_name": "files",
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-14/native/GLOBAL_ANALYSISFORECAST_PHY_001_024/cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m_202406",
+                      "variables": [
+                        {
+                          "short_name": "so",
+                          "standard_name": "sea_water_salinity",
+                          "units": "1e-3",
+                          "bbox": [
+                            -180.0,
+                            -80.0,
+                            179.91668701171875,
+                            90.0
+                          ],
+                          "coordinates": []
+                        }
+                      ]
+                    },
+                    {
+                      "service_name": "wmts",
+                      "service_short_name": "wmts",
+                      "uri": "https://wmts.marine.copernicus.eu/teroWmts/GLOBAL_ANALYSISFORECAST_PHY_001_024/cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m_202406?service=WMTS&request=GetCapabilities",
+                      "variables": [
+                        {
+                          "short_name": "so",
+                          "standard_name": "sea_water_salinity",
+                          "units": "1e-3",
+                          "bbox": [
+                            -180.0,
+                            -80.0,
+                            179.91668701171875,
+                            90.0
+                          ],
+                          "coordinates": []
+                        }
+                      ]
+                    },
+                    {
+                      "service_name": "arco-geo-series",
+                      "service_short_name": "geoseries",
+                      "service_format": "zarr",
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-010/arco/GLOBAL_ANALYSISFORECAST_PHY_001_024/cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m_202406/timeChunked.zarr",
+                      "variables": [
+                        {
+                          "short_name": "so",
+                          "standard_name": "sea_water_salinity",
+                          "units": "1e-3",
+                          "bbox": [
+                            -180.0,
+                            -80.0,
+                            179.91668701171875,
+                            90.0
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "depth",
+                              "coordinate_unit": "m",
+                              "values": [
+                                5727.9169921875,
+                                5274.7841796875,
+                                4833.291015625,
+                                4405.22412109375,
+                                3992.48388671875,
+                                3597.031982421875,
+                                3220.820068359375,
+                                2865.702880859375,
+                                2533.3359375,
+                                2225.077880859375,
+                                1941.8929443359375,
+                                1684.2840576171875,
+                                1452.2509765625,
+                                1245.291015625,
+                                1062.43994140625,
+                                902.3392944335938,
+                                763.3331298828125,
+                                643.5667724609375,
+                                541.0889282226562,
+                                453.9377136230469,
+                                380.2130126953125,
+                                318.1274108886719,
+                                266.0403137207031,
+                                222.47520446777344,
+                                186.12559509277344,
+                                155.85069274902344,
+                                130.66600036621094,
+                                109.72930145263672,
+                                92.3260726928711,
+                                77.85385131835938,
+                                65.80726623535156,
+                                55.76428985595703,
+                                47.37369155883789,
+                                40.344051361083984,
+                                34.43415069580078,
+                                29.444730758666992,
+                                25.211410522460938,
+                                21.598819732666016,
+                                18.495559692382812,
+                                15.810070037841797,
+                                13.467140197753906,
+                                11.404999732971191,
+                                9.572997093200684,
+                                7.92956018447876,
+                                6.440614223480225,
+                                5.078224182128906,
+                                3.8194949626922607,
+                                2.6456689834594727,
+                                1.5413750410079956,
+                                0.49402499198913574
+                              ],
+                              "chunking_length": 1,
+                              "axis": "z"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": -80.0,
+                              "maximum_value": 90.0,
+                              "step": 0.08333333333333333,
+                              "chunking_length": 512,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": -180.0,
+                              "maximum_value": 179.91668701171875,
+                              "step": 0.08333333804392655,
+                              "chunking_length": 2048,
+                              "axis": "x"
+                            },
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1654041600000.0,
+                              "maximum_value": 1789516800000.0,
+                              "step": 86400000.0,
+                              "chunking_length": 1,
+                              "axis": "t"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "service_name": "arco-time-series",
+                      "service_short_name": "timeseries",
+                      "service_format": "zarr",
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-010/arco/GLOBAL_ANALYSISFORECAST_PHY_001_024/cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m_202406/geoChunked.zarr",
+                      "variables": [
+                        {
+                          "short_name": "so",
+                          "standard_name": "sea_water_salinity",
+                          "units": "1e-3",
+                          "bbox": [
+                            -180.0,
+                            -80.0,
+                            179.91668701171875,
+                            90.0
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "depth",
+                              "coordinate_unit": "m",
+                              "values": [
+                                5727.9169921875,
+                                5274.7841796875,
+                                4833.291015625,
+                                4405.22412109375,
+                                3992.48388671875,
+                                3597.031982421875,
+                                3220.820068359375,
+                                2865.702880859375,
+                                2533.3359375,
+                                2225.077880859375,
+                                1941.8929443359375,
+                                1684.2840576171875,
+                                1452.2509765625,
+                                1245.291015625,
+                                1062.43994140625,
+                                902.3392944335938,
+                                763.3331298828125,
+                                643.5667724609375,
+                                541.0889282226562,
+                                453.9377136230469,
+                                380.2130126953125,
+                                318.1274108886719,
+                                266.0403137207031,
+                                222.47520446777344,
+                                186.12559509277344,
+                                155.85069274902344,
+                                130.66600036621094,
+                                109.72930145263672,
+                                92.3260726928711,
+                                77.85385131835938,
+                                65.80726623535156,
+                                55.76428985595703,
+                                47.37369155883789,
+                                40.344051361083984,
+                                34.43415069580078,
+                                29.444730758666992,
+                                25.211410522460938,
+                                21.598819732666016,
+                                18.495559692382812,
+                                15.810070037841797,
+                                13.467140197753906,
+                                11.404999732971191,
+                                9.572997093200684,
+                                7.92956018447876,
+                                6.440614223480225,
+                                5.078224182128906,
+                                3.8194949626922607,
+                                2.6456689834594727,
+                                1.5413750410079956,
+                                0.49402499198913574
+                              ],
+                              "chunking_length": 2,
+                              "axis": "z"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": -80.0,
+                              "maximum_value": 90.0,
+                              "step": 0.08333333333333333,
+                              "chunking_length": 32,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": -180.0,
+                              "maximum_value": 179.91668701171875,
+                              "step": 0.08333333804392655,
+                              "chunking_length": 64,
+                              "axis": "x"
+                            },
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1654041600000.0,
+                              "maximum_value": 1789516800000.0,
+                              "step": 86400000.0,
+                              "chunking_length": 134,
+                              "axis": "t"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "released_date": "2024-06-18T13:00:00.000Z",
+                  "arco_updated_date": "2026-09-07T02:50:32.599Z",
+                  "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/GLOBAL_ANALYSISFORECAST_PHY_001_024/cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m_202406/dataset.stac.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

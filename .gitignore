@@ -1,0 +1,77 @@
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+!*.env.example
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*credentials*
+*secret*
+
+# Downloaded data, model weights, browser profiles, and run outputs
+data/*
+!data/README.md
+**/Default/Network/Cookies*
+**/Default/Login Data*
+**/Default/Local Storage/**
+**/Default/Session Storage/**
+**/Default/History*
+**/Local State
+*.nc
+*.zarr/
+*.grib
+*.grb
+*.h5
+*.hdf5
+*.sqlite
+*.db
+*.pt
+*.pth
+*.ckpt
+*.pkl
+artifacts/
+output/
+tmp/
+logs/
+*.log
+*.log.*
+api.stdout.log
+api.stderr.log
+vite.stdout.log
+vite.stderr.log
+
+# Local tooling, dependencies, and build products
+.git/
+.backups/
+.codex-*/
+.runtime/
+.chart-data-*/
+.venv/
+node_modules/
+dist/
+dist-ssr/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+
+# Working screenshots and draft presentations
+qa-*.png
+actual-screenshot.png
+oceanlens-current.png
+~$*.pptx
+deliverables/
+
+# Private submission material and office documents
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+docs/numbers.txt
